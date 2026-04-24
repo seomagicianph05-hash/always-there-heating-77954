@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seomagicianph05-hash.github.io/always-there-heating-77954/sitemap.xml
+Sitemap: https://always-there-heating-77954.pages.dev/sitemap.xml
